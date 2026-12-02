@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dimapoint</title>
+<meta name="description" content="Proyectos personales de Agustín Di Mario.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23a3271c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">
+<style>
+  :root {
+    --papel: #f5f2ea;
+    --tinta: #1c1b18;
+    --gris: #67635a;
+    --filete: #d3cdbf;
+    --acento: #a3271c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --papel: #141310;
+      --tinta: #ebe6da;
+      --gris: #9d978a;
+      --filete: #38352e;
+      --acento: #e2735f;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { background: var(--papel); color: var(--tinta); }
+  body {
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-size: 1.1875rem;
+    line-height: 1.5;
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 9vw, 6rem) 1.5rem 4rem;
+  }
+  header { border-bottom: 3px double var(--tinta); padding-bottom: 1.1rem; }
+  h1 {
+    font-weight: 600;
+    font-size: clamp(3.25rem, 14vw, 5.75rem);
+    line-height: .95;
+    letter-spacing: -.025em;
+  }
+  .punto { color: var(--acento); }
+  header p { margin-top: .8rem; color: var(--gris); }
+  .mono {
+    font-family: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+    font-size: .8125rem;
+    letter-spacing: .01em;
+    color: var(--gris);
+  }
+  ol { list-style: none; padding: 0; }
+  li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: .3rem 1.5rem;
+    align-items: baseline;
+    padding: 1.35rem 0;
+    border-bottom: 1px solid var(--filete);
+  }
+  li a {
+    color: inherit;
+    font-size: 1.375rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-decoration: none;
+  }
+  li a:hover, li a:focus-visible {
+    color: var(--acento);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .18em;
+  }
+  li p { grid-column: 1 / -1; color: var(--gris); }
+  @media (max-width: 34rem) {
+    li { grid-template-columns: 1fr; }
+    li .mono { grid-row: 3; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>dimapoint<span class="punto">.</span></h1>
+  <p>Proyectos personales de Agustín Di Mario.</p>
+</header>
+<main>
+  <ol>
+    <li>
+      <a href="/cartelera-cordoba/">Cartelera de Córdoba en versión original</a>
+      <span class="mono">/cartelera-cordoba/</span>
+      <p>Los horarios de cine subtitulado de cuatro salas de Córdoba en una sola página, actualizados cinco veces por día.</p>
+    </li>
+    <li>
+      <a href="https://github.com/dimapoint">Código en GitHub</a>
+      <span class="mono">github.com/dimapoint</span>
+      <p>Los repositorios públicos, incluido el de esta página.</p>
+    </li>
+  </ol>
+</main>
+</body>
+</html>
